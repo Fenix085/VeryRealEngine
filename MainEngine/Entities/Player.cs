@@ -12,7 +12,7 @@ public class Player : Sprite
 {
     public AnimatedSprite? Sprite { get; set; }
     public Health Health;
-    public const float MOVEMENT_SPEED = 3f;
+    public const float MOVEMENT_SPEED = 2.5f;
 
     private readonly Texture2D? _pixel;
     private const int DEBUG_SIZE = 32;

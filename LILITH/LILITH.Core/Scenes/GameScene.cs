@@ -612,7 +612,7 @@ if (_isPauseMenu)
                         // Big explosion (radius 120) vs line explosion (radius 45)
                         float strength = 1f;
 
-                        int ms = 2000;
+                        int ms = 1000;
 
                         pad.SetVibration(strength, TimeSpan.FromMilliseconds(ms));
                     }

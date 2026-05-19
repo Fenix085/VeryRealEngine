@@ -437,6 +437,12 @@ if (pausePressed)
         }
 
         var player = _controller.Player;
+        float r = player.GetBounds().Radius;
+        
+        player.Position = new Vector2(
+            MathHelper.Clamp(player.Position.X, _mapBounds.Left   + r, _mapBounds.Right  - r),
+            MathHelper.Clamp(player.Position.Y, _mapBounds.Top    + r, _mapBounds.Bottom - r));
+
         var vj     = HQ.GraphicsDevice.Viewport;
 
         _enemySpawner.Update(gameTime, player.Position,

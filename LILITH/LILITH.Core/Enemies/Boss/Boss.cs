@@ -15,8 +15,8 @@ public class Boss : Enemy
     public Boss(AnimatedSprite sprite, Vector2 position, int hp)
         : base(sprite, position, hp)
     {
-        DetectionRadius = 400f;
-        FollowRadius = 300f;
+        DetectionRadius = 1000f;
+        FollowRadius = 1000f;
         _fsm = new BossFSM(this);
     }
 

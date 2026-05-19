@@ -10,7 +10,7 @@ public class SlashAbility : IAbility
 {
     public string Name        => "Banana Slash";
     public string Description => "Slash attack\n in the direction of movement.";
-    public int Damage { get; private set; } = 10;
+    public int Damage { get; private set; } = 1;
     public Texture2D Icon => AbilityAssets.SlashIcon;
 
     // ── Параметры ─────────────────────────────────────────────────────────
@@ -23,9 +23,9 @@ public class SlashAbility : IAbility
     private const float BASE_ARC_ANGLE    = MathF.PI * 0.6f; 
     private const float BASE_ARC_RADIUS   = 55f;
     private const float BASE_INTERVAL     = 1.0f;
-    private const float BASE_SWING_DUR    = 0.22f;
+    private const float BASE_SWING_DUR    = 0.10f;
 
-    // ── Состояние ─────────────────────────────────────────────────────────
+    // ── State ─────────────────────────────────────────────────────────
 
     private float   _attackTimer;   
     private float   _swingTimer;    
